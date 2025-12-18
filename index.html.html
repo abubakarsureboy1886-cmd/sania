@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANIYA KAILAN MOH'D | Professional Civil Engineer</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #0b3c5d;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        nav {
+            background: #1d2731;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 10px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px 15px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0b3c5d;
+        }
+        .about img, .projects img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+        }
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+        .services li {
+            background: #f4f4f4;
+            margin: 10px 0;
+            padding: 15px;
+            border-left: 5px solid #0b3c5d;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+        }
+        .project-item img {
+            width: 100%;
+            height: auto;
+        }
+        form {
+            max-width: 600px;
+            margin: auto;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1em;
+        }
+        form button {
+            width: 100%;
+            background: #0b3c5d;
+            color: #fff;
+            border: none;
+            padding: 14px;
+            cursor: pointer;
+            font-size: 1.1em;
+        }
+        form button:hover {
+            background: #092c44;
+        }
+        footer {
+            background: #1d2731;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        /* MOBILE OPTIMIZATION */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            header p {
+                font-size: 1em;
+            }
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+        }
+    
+        /* FLOATING WHATSAPP BUTTON */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: #fff;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 55px;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        .whatsapp-float:hover {
+            background: #1ebe5d;
+        }
+    </style>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/255620232710" target="_blank" class="whatsapp-float">💬</a>
+
+<header>
+    <h1>SANIYA KAILAN MOH'D</h1>
+    <p>Professional Civil Engineer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am a professional Civil Engineer with strong experience in design, construction supervision,
+        project management, and infrastructure development. I am committed to delivering safe,
+        sustainable, and cost-effective engineering solutions.
+    </p>
+    <!-- IMAGE PLACEHOLDER -->
+    <img src="images/picture1.JPEG" alt="Engineer Profile Photo">
+</section>
+
+<section id="services" class="services">
+    <h2 class="section-title">Services</h2>
+    <ul>
+        <li>Structural Design and Analysis</li>
+        <li>Building Construction Supervision</li>
+        <li>Roads and Infrastructure Projects</li>
+        <li>Quantity Surveying and Cost Estimation</li>
+        <li>Project Planning and Management</li>
+    </ul>
+</section>
+
+<section id="projects" class="projects">
+    <h2 class="section-title">Previous Projects</h2>
+    <div class="projects-grid">
+        <div class="project-item">
+            <!-- IMAGE PLACEHOLDER -->
+            <img src="images/project1.JPEG" alt="Project Image">
+            <p>Project Description</p>
+        </div>
+        <div class="project-item">
+            <!-- IMAGE PLACEHOLDER -->
+            <img src="images/project2.JPEG" alt="Project Image">
+            <p>Project Description</p>
+        </div>
+        <div class="project-item">
+            <!-- IMAGE PLACEHOLDER -->
+            <img src="images/project3.JPEG" alt="Project Image">
+            <p>Project Description</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact & Service Application</h2>
+    <p style="text-align:center;">Fill the form below to apply for my services or contact me directly via WhatsApp.</p>
+
+    <p style="text-align:center; font-size:1.1em;">
+        📞 <strong>WhatsApp:</strong> 
+        <a href="https://wa.me/255620232710" target="_blank" style="color:#0b3c5d; font-weight:bold; text-decoration:none;">
+            +255 620232710
+        </a>
+    </p>
+
+    <form action="abubakarsureboy1886@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Your Full Name" required>
+        <input type="email" name="Email" placeholder="Your Email Address" required>
+        <input type="text" name="Service" placeholder="Service Required" required>
+        <textarea name="Message" rows="5" placeholder="Project Details" required></textarea>
+        <button type="submit">Send Request</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 SANIYA KAILAN MOH'D | Professional Civil Engineer</p>
+</footer>
+
+</body>
+</html>
